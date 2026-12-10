@@ -11,8 +11,7 @@ export function useUmami() {
   const track = useCallback(
     async (
       eventOrProperties:
-        | PortfolioEvent
-        | Record<string, string | number | boolean>,
+        PortfolioEvent | Record<string, string | number | boolean>,
       eventData?: UmamiEventData
     ) => {
       if (typeof window === 'undefined' || !window.umami) {

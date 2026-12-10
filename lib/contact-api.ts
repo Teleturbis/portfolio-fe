@@ -29,8 +29,7 @@ class ContactApiClient {
       });
 
       const result = (await response.json()) as
-        | ContactApiResponse
-        | ContactApiError;
+        ContactApiResponse | ContactApiError;
 
       if (!response.ok) {
         // Handle HTTP errors

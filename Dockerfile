@@ -3,7 +3,7 @@
 # Node- und pnpm-Versionen werden dynamisch aus .nvmrc und package.json gelesen
 
 # Build Stage
-FROM node:22-alpine AS builder
+FROM node:24-alpine AS builder
 
 # Arbeitsverzeichnis setzen
 WORKDIR /app
@@ -27,7 +27,7 @@ COPY . .
 RUN pnpm build
 
 # Production Stage
-FROM node:22-alpine AS runner
+FROM node:24-alpine AS runner
 
 WORKDIR /app
 

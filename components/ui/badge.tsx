@@ -26,7 +26,8 @@ const badgeVariants = cva(
 );
 
 export interface BadgeProps
-  extends React.ComponentPropsWithoutRef<'span'>,
+  extends
+    React.ComponentPropsWithoutRef<'span'>,
     VariantProps<typeof badgeVariants> {
   asChild?: boolean;
 }
