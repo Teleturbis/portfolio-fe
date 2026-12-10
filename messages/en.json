@@ -9,21 +9,21 @@
     "aria": {
       "toggleDarkMode": "Toggle dark mode",
       "contactButton": "Jump to contact form",
-      "toggleLanguage": "Toggle language"
+      "toggleLanguage": "Switch language"
     }
   },
   "Hero": {
-    "title": "Fullstack WebDev with Passion",
-    "description": "I develop modern, accessible and high-performance web applications that inspire.",
+    "title": "Fullstack Software Engineer & Systems Architect",
+    "description": "From embedded electronics to the cloud: I build scalable web platforms, resilient APIs, and connected hardware-software systems.",
     "cta": {
-      "contact": "Get in touch",
-      "projects": "View projects"
+      "contact": "Get in Touch",
+      "projects": "View Projects"
     }
   },
   "About": {
-    "title": "About me",
-    "paragraph1": "As a passionate fullstack developer, I combine technical expertise with creative design. My focus is on developing applications that are not only functional, but also intuitive and accessible.",
-    "paragraph2": "With several years of experience in modern web technologies, I develop tailored solutions that meet my clients' individual requirements.",
+    "title": "About Me",
+    "paragraph1": "As a Fullstack Software Engineer and Systems Architect, I bridge modern web development with robust server infrastructure and hardware-near system integration. My focus is on building reliable, maintainable, and intuitive solutions—from custom microcontroller PCBs to scalable cloud platforms.",
+    "paragraph2": "With years of experience in TypeScript, React, Next.js, and Node.js, I take software from initial architectural decisions through CI/CD pipelines into production—including technical team leadership and engineering standardization.",
     "imageAlt": "Logo"
   },
   "Skills": {
@@ -34,86 +34,103 @@
         "name": "Frontend",
         "icon": "Code2",
         "highlights": [
-          "React • Next.js (SSR/ISR)",
-          "Native Web Components",
+          "TypeScript • React • Next.js",
+          "Design Systems & Storybook",
           "TailwindCSS + shadcn/ui",
-          "Turborepo • Webpack",
-          "Performance & Accessibility (A11y)"
+          "Turborepo • Webpack • Vite",
+          "Performance, Testing & A11y"
         ],
         "items": [
-          "JavaScript (ES6+) & strong TypeScript knowledge",
-          "React Hooks, Context, Suspense, dynamic imports",
-          "Next.js with SEO, middleware, API routes, ISR/SSG/SSR",
-          "Native Web Components with Custom Elements & Shadow DOM",
-          "TailwindCSS, shadcn/ui, Framer Motion, Lucide Icons",
+          "TypeScript & modern JavaScript (ES6+) across the entire stack",
+          "React Hooks, Context, Suspense & performant state architectures",
+          "Next.js (App Router, SSR, ISR, Middleware, BFF Proxy & API Routes)",
+          "UI engineering workflows with Figma, Storybook & Vue Web Components",
+          "TailwindCSS, shadcn/ui, Framer Motion & Accessibility (A11y)",
           "Turborepo monorepo architecture (apps/*, packages/*)",
-          "Webpack multi-entry builds, caching & asset optimization",
-          "Lighthouse optimization, lazy loading, accessibility",
-          "Landing pages @ scale, Phoenix MasterTag integration"
+          "Bundling & asset optimization with Webpack and Vite",
+          "High test coverage (>80% unit tests), Lighthouse & A/B testing"
         ]
       },
       {
         "name": "Backend",
         "icon": "Database",
         "highlights": [
-          "Node.js • Express",
-          "Python • FastAPI",
-          "PostgreSQL + pgvector",
-          "Redis (Queue/Caching)",
-          "REST APIs"
+          "Node.js • Express • REST APIs",
+          "PostgreSQL • MariaDB • MongoDB",
+          "TimescaleDB • Redis",
+          "Keycloak (SSO / RBAC)",
+          "System Architecture & Auth"
         ],
         "items": [
-          "Node.js & Express services, middleware, rate limiting",
-          "Python FastAPI (CTranslate2 / MarianMT integration)",
-          "PostgreSQL schema design, indexes, batch writes",
-          "pgvector for semantic search (embeddings)",
-          "Redis for queueing, workers & caching",
-          "Feed processing: product data, translations, vectorization",
-          "Recommendation logic based on cosine similarity",
-          "RESTful API design with auth & logging",
-          "Automated data processing pipelines"
+          "Node.js & Express backends, middleware, Zod validation & rate limiting",
+          "RESTful API design, Backend-for-Frontend (BFF) & third-party integrations",
+          "Relational & NoSQL databases: PostgreSQL, MariaDB, MongoDB & TypeORM",
+          "Time-series databases (TimescaleDB) for telemetry & sensor logging",
+          "Caching, background workers & queues with Redis",
+          "Identity & Access Management (Keycloak SSO, OAuth2, RBAC & audit logs)",
+          "Python automation & FastAPI microservices",
+          "High-throughput systems (130+ req/s) & zero-dependency engines"
         ]
       },
       {
-        "name": "DevOps",
+        "name": "DevOps & Infrastructure",
         "icon": "Layers",
         "highlights": [
-          "Docker • Swarm • Portainer",
-          "Traefik (TLS/Wildcard)",
-          "CI/CD with Bitbucket",
-          "Hetzner + on-prem servers",
-          "Monitoring (Grafana / Wazuh)"
+          "Linux • Proxmox • Docker (Swarm)",
+          "Traefik v3 • Keycloak SSO",
+          "CI/CD Pipelines & Git",
+          "Grafana • Loki • Prometheus",
+          "Hetzner Cloud + On-Prem"
         ],
         "items": [
-          "Docker Compose & Swarm deployments with rolling updates",
-          "Traefik ingress, TLS termination, OAuth2-Proxy / Keycloak",
-          "Portainer management, Bitbucket pipelines, webhooks",
-          "Hetzner Cloud (CX instances) & HP DL380 homelab",
-          "Raspberry Pi cluster & mini-PC nodes",
-          "Networking: VLANs, WireGuard/Netbird, 2.5–10 Gbit LAN",
-          "Monitoring: Grafana, Loki, Promtail, Node Exporter, cAdvisor",
-          "Security: Wazuh, OPNsense, AdGuard, Fail2Ban",
-          "NFS storage, NAS, volumes, offsite backups"
+          "Container orchestration with Docker Compose & Docker Swarm (rolling updates)",
+          "Traefik v3 reverse proxy, automated TLS & OAuth2 Proxy / Keycloak",
+          "Centralized Git workflows & automated CI/CD pipelines with test gates",
+          "Hybrid infrastructure: Hetzner Cloud & on-premise enterprise servers (Proxmox)",
+          "Zero-Trust networking with Mesh VPN (Netbird / WireGuard) & 2-tier PKI",
+          "Observability & monitoring with Grafana, Loki, Promtail & Prometheus",
+          "Workflow automation with n8n & Infrastructure-as-Code (Ansible)",
+          "Security hardening, secrets management & automated offsite backups"
         ]
       },
       {
-        "name": "Soft skills",
-        "icon": "UsersRound",
+        "name": "Embedded & Hardware",
+        "icon": "Cpu",
         "highlights": [
-          "Architecture & ownership",
-          "Team leadership (informal)",
-          "Communication & mentoring",
-          "Customer focus",
-          "Problem solving"
+          "STM32 • ESP32 • Embedded C/C++",
+          "PCB Design with KiCad",
+          "Sensors, Buses & 0–10V Control",
+          "On-Site HMI & Kiosk UIs",
+          "3D Printing & Enclosure CAD"
         ],
         "items": [
-          "Project leadership from architecture to go-live",
-          "Defining technical standards (linting, pipelines, repos)",
-          "Team enablement: brown-bags, guidelines, reviews",
-          "Direct, honest and solution-oriented communication",
-          "Fast learner & eager to experiment (AI, IoT, ML)",
-          "Responsible, strategic thinking",
-          "Balance of control & flexibility within the team"
+          "Microcontroller firmware development on STM32 and ESP32 in Embedded C/C++",
+          "Custom schematic design & multi-layer PCB routing in KiCad",
+          "Acquisition & processing of temperature, pressure & inertial sensors (IMU / GNSS)",
+          "Analog & digital interfaces (0–10V pump control, UART, I2C, SPI, 1-Wire)",
+          "Local human-machine interfaces (HMI with TFT color display & rotary encoder)",
+          "Dual-circuit hardware/software safety concepts (E-Stop) & edge logic",
+          "Custom protective & DIN-rail enclosure design (CAD & 3D printing)"
+        ]
+      },
+      {
+        "name": "Leadership & Mindset",
+        "icon": "UsersRound",
+        "highlights": [
+          "System Architecture & Ownership",
+          "Technical Team Leadership",
+          "Onboarding & Tech Training",
+          "Quality Standards & Reviews",
+          "Analytical Problem-Solving"
+        ],
+        "items": [
+          "End-to-end technical ownership from architectural design to production go-live",
+          "Technical team leadership: capacity planning, workload balancing & ticket prioritization",
+          "Establishing engineering standards (Git workflows, linting, CI quality budgets)",
+          "Developer onboarding & internal workshops (React, TypeScript, Git, Copilot)",
+          "Resilient architecture recovery & refactoring of legacy codebases under pressure",
+          "Close collaboration in cross-functional product teams (FE/BE, DevOps, UI/UX, PM)",
+          "Pragmatic, transparent, and solution-oriented communication"
         ]
       }
     ]
@@ -122,20 +139,131 @@
     "title": "Projects",
     "items": [
       {
+        "title": "Poolboy – Automated Plant & Water Control System",
+        "description": "Custom-engineered, three-tier control and monitoring system for automated water treatment and pump regulation. Spanning a custom KiCad PCB based on an STM32 microcontroller (sensors, 0–10V pump control, dual-circuit hardware/software E-Stop), a wall-mounted ESP32 HMI unit with color display and rotary encoder, and a Linux backend with TimescaleDB and a reactive Next.js dashboard.",
+        "image": "/poolboy.png",
+        "type": "Hardware, Embedded & Cloud",
+        "tags": [
+          "STM32",
+          "ESP32",
+          "Embedded C/C++",
+          "KiCad (PCB)",
+          "0-10V & Sensors",
+          "TypeScript",
+          "React",
+          "Next.js",
+          "Node.js",
+          "TimescaleDB",
+          "Docker"
+        ],
+        "links": {
+          "github": {
+            "label": "GitHub",
+            "url": "https://github.com/Teleturbis"
+          }
+        }
+      },
+      {
+        "title": "CMS Inside & High-Performance Mastertag",
+        "description": "In-house architecture and development of a multi-tenant CMS for 200+ enterprise clients with Keycloak SSO, alongside a full rewrite of the business-critical Mastertag from legacy ES5 to modular TypeScript (130 req/s, 90% code reduction, +110% commission revenue). Introduced centralized Git workflows, CI/CD pipelines, and automated test gates.",
+        "employer": "Kupona GmbH",
+        "image": "/kupona.png",
+        "tags": [
+          "TypeScript",
+          "Next.js",
+          "Node.js",
+          "Express",
+          "MongoDB",
+          "Keycloak",
+          "Docker",
+          "Traefik",
+          "Grafana",
+          "CI/CD"
+        ],
+        "type": "Work Project",
+        "links": {
+          "website": {
+            "label": "Kupona GmbH",
+            "url": "https://kupona.de"
+          }
+        }
+      },
+      {
+        "title": "Rechnungen365 – B2B Invoicing Platform",
+        "description": "Multi-tenant open-source SaaS platform for automated invoicing and customer management tailored to SMBs and trades. Built as a Turborepo monorepo with Next.js 16, Express, and TypeORM, secured via Keycloak SSO, a Backend-for-Frontend (BFF) proxy, dynamic PDF generation, and automated CI quality budgets.",
+        "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+        "type": "Open Source / SaaS",
+        "tags": [
+          "Next.js 16",
+          "TypeScript",
+          "Express",
+          "TypeORM",
+          "PostgreSQL",
+          "Keycloak",
+          "Turborepo",
+          "TailwindCSS",
+          "CI/CD"
+        ],
+        "links": {
+          "github": {
+            "label": "GitHub",
+            "url": "https://github.com/Teleturbis"
+          }
+        }
+      },
+      {
+        "title": "2D/3D Excavator Guidance System",
+        "description": "Modular assistance system for centimeter-accurate depth and slope guidance on compact excavators. Sensor fusion combining dual-RTK GNSS and IMU tilt sensors via an STM32 controller, paired with an intuitive elevation indicator and 3D collision check on a rugged kiosk tablet—non-invasive to hydraulics, with cloud blueprint sync.",
+        "image": "https://images.unsplash.com/photo-1581094288338-2314dddb7ece?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+        "type": "System Architecture & Concept",
+        "tags": ["STM32", "Embedded C", "Sensor Fusion (IMU/RTK)", "Kiosk Tablet UI", "TypeScript", "Cloud Sync"],
+        "links": {
+          "github": {
+            "label": "GitHub",
+            "url": "https://github.com/Teleturbis"
+          }
+        }
+      },
+      {
+        "title": "Hybrid Server & Zero-Trust Infrastructure",
+        "description": "High-availability hybrid setup combining on-premise hardware (Proxmox / enterprise rack) and Hetzner Cloud, interconnected via a secure mesh VPN. Container orchestration with Docker Swarm and Traefik v3, centralized identity management via Keycloak SSO, 2-tier PKI, n8n workflow automation, and full-stack observability with Grafana and Loki.",
+        "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+        "type": "Infrastructure",
+        "tags": [
+          "Linux",
+          "Proxmox",
+          "Docker Swarm",
+          "Traefik v3",
+          "Keycloak",
+          "Netbird",
+          "Grafana",
+          "Loki",
+          "n8n",
+          "Ansible",
+          "Zero Trust",
+          "Hetzner Cloud"
+        ],
+        "links": {
+          "docs": {
+            "label": "More Info",
+            "url": "https://gitlab.com/teleturbis1/public/kp-infrastructure"
+          }
+        }
+      },
+      {
         "title": "This Portfolio",
-        "description": "Fully featured fullstack portfolio with CI/CD, automated deployment via Docker Swarm and Traefik. Frontend in Next.js + TypeScript with i18n, dark/light mode and motion animations. Backend in Express with Zod validation, Nodemailer and rate limiting. Completely open source.",
+        "description": "Fullstack portfolio engineered with automated deployments via Docker Swarm, Traefik, and CI/CD. Frontend built with Next.js and TypeScript featuring i18n, dark/light mode, and motion animations; backend powered by Express with Zod validation, Nodemailer, and rate limiting.",
         "image": "https://images.unsplash.com/photo-1546900703-cf06143d1239?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3ZWIlMjBkZXZlbG9wbWVudCUyMGNvZGV8ZW58MXx8fHwxNzYwNjUwMzM5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
         "type": "Personal",
         "tags": [
           "Next.js",
           "TypeScript",
           "TailwindCSS",
-          "Express.js",
+          "Express",
           "Zod",
           "Docker Swarm",
           "Traefik",
           "CI/CD",
-          "Husky",
           "ESLint",
           "Prettier"
         ],
@@ -149,94 +277,33 @@
             "url": "https://gitlab.com/teleturbis1/public/portfolio-be"
           }
         }
-      },
-      {
-        "title": "Homelab & Private Cloud",
-        "description": "Hybrid Cloud System Architecture & DevOps Lab. Fully automated cluster (on-prem & cloud) based on Docker Swarm and Ansible. Secured through a zero-trust strategy (Netbird, Keycloak) and monitored by a modern observability stack (Prometheus, Loki, Wazuh). Design focus: Maximum maintainability with minimal operational costs.",
-        "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
-        "type": "Personal",
-        "tags": [
-          "DevOps",
-          "Ansible",
-          "IaC",
-          "Docker Swarm",
-          "Traefik",
-          "Keycloak",
-          "Netbird",
-          "Prometheus",
-          "Loki",
-          "Grafana",
-          "Wazuh",
-          "Infisical",
-          "Zero Trust",
-          "Self-Hosting",
-          "Hetzner Cloud",
-          "OpenWRT",
-          "NFS",
-          "GPU-Server",
-          "Kubernetes",
-          "Terraform"
-        ],
-        "links": {
-          "docs": {
-            "label": "More Info",
-            "url": "https://gitlab.com/teleturbis1/public/kp-infrastructure"
-          }
-        }
-      },
-      {
-        "title": "Phoenix MasterTag",
-        "description": "Modular tracking container for 200+ advertisers. Introduced architecture modernization, Git standards and CI/CD. Scaled to >50 million requests per month.",
-        "employer": "Kupona GmbH",
-        "image": "/kupona.png",
-        "tags": [
-          "Node.js",
-          "Express",
-          "TypeScript",
-          "MongoDB",
-          "AWS S3",
-          "CI/CD",
-          "Next.js",
-          "TailwindCSS",
-          "Zod",
-          "Keycloak",
-          "Hetzner Cloud",
-          "Docker"
-        ],
-        "type": "Work Project",
-        "links": {
-          "website": {
-            "label": "Kupona GmbH",
-            "url": "https://kupona.de"
-          }
-        }
       }
     ]
   },
   "Contact": {
     "title": "Contact",
-    "intro": "Do you have an exciting project in mind? Let's talk about it!",
+    "intro": "Have an exciting project or a challenge at the intersection of software, infrastructure, and hardware? Let's talk!",
     "form": {
       "name": {
         "label": "Name",
-        "placeholder": "John Doe"
+        "placeholder": "Jane Doe"
       },
       "email": {
         "label": "Email",
-        "placeholder": "john@example.com"
+        "placeholder": "jane@example.com"
       },
       "subject": {
         "label": "Subject",
-        "placeholder": "Project inquiry"
+        "placeholder": "Project Inquiry"
       },
       "message": {
         "label": "Message",
         "placeholder": "Tell me about your project..."
       },
-      "submit": "Send message",
+      "submit": "Send Message",
       "success": "Message sent successfully! I'll get back to you soon.",
-      "failure": "Failed to send. Please try again.",
-      "sending": "Sending...",
+      "failure": "Failed to send message. Please try again.",
+      "sending": "Sending",
       "sent": "Sent!"
     }
   },

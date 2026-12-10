@@ -13,14 +13,14 @@ export function ImageWithFallback(props: ImageProps) {
 
   const { src, alt, style, className, ...rest } = props;
 
-  if (!src) setDidError(true);
+  const showFallback = didError || !src;
 
-  return didError ? (
+  return showFallback ? (
     <div
       className={`inline-block bg-gray-100 text-center align-middle ${className ?? ''}`}
       style={style}
     >
-      <div className='flex h-full w-full items-center justify-center'>
+      <div className='relative flex h-full w-full items-center justify-center'>
         <Image
           src={ERROR_IMG_SRC}
           alt='Error loading image'
@@ -31,7 +31,7 @@ export function ImageWithFallback(props: ImageProps) {
     </div>
   ) : (
     <Image
-      src={src || ''}
+      src={src}
       alt={alt || ''}
       className={className}
       style={style}

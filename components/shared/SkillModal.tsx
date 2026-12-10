@@ -83,7 +83,7 @@ export function SkillModal({
                         transition={{ delay: 0.2 + index * 0.05 }}
                         className='bg-muted hover:bg-primary/10 flex items-center gap-3 rounded-lg p-3 transition-colors'
                       >
-                        <span className='bg-primary h-2 w-2 rounded-full' />
+                        <span className='bg-primary h-2 w-2 shrink-0 rounded-full' />
                         <span className='font-medium'>{item}</span>
                       </motion.li>
                     ))}

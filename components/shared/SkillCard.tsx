@@ -48,13 +48,13 @@ export function SkillCard({
                   (item, itemIndex) =>
                     itemIndex < 3 && (
                       <li key={itemIndex} className='flex items-center gap-2'>
-                        <span className='bg-primary h-1.5 w-1.5 rounded-full' />
+                        <span className='bg-primary h-1.5 w-1.5 shrink-0 rounded-full' />
                         {item}
                       </li>
                     )
                 )}
                 <li className='flex items-center gap-2 hover:underline'>
-                  <span className='bg-primary h-1.5 w-1.5 rounded-full' />
+                  <span className='bg-primary h-1.5 w-1.5 shrink-0 rounded-full' />
                   {t('more')}
                 </li>
               </ul>

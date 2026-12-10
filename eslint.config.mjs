@@ -1,9 +1,10 @@
 import js from '@eslint/js';
-import reactPlugin from 'eslint-plugin-react';
+import eslintReact from '@eslint-react/eslint-plugin';
 import reactHooksPlugin from 'eslint-plugin-react-hooks';
+import { defineConfig } from 'eslint/config';
 import tseslint from 'typescript-eslint';
 
-export default tseslint.config(
+export default defineConfig(
   // Base recommended configs
   js.configs.recommended,
   ...tseslint.configs.recommended,
@@ -12,7 +13,7 @@ export default tseslint.config(
   {
     files: ['**/*.{js,jsx,ts,tsx}'],
     plugins: {
-      react: reactPlugin,
+      '@eslint-react': eslintReact,
       'react-hooks': reactHooksPlugin,
     },
     rules: {
@@ -44,13 +45,7 @@ export default tseslint.config(
 
       // React/Next.js spezifische Regeln
       'react-hooks/exhaustive-deps': 'error',
-      'react/jsx-no-target-blank': 'error',
-      'react/no-unescaped-entities': 'error',
-    },
-    settings: {
-      react: {
-        version: 'detect',
-      },
+      '@eslint-react/dom-no-unsafe-target-blank': 'error',
     },
   },
 

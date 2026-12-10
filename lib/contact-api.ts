@@ -48,7 +48,8 @@ class ContactApiClient {
       }
 
       throw new Error(
-        'An unexpected error occurred while sending the contact form'
+        'An unexpected error occurred while sending the contact form',
+        { cause: error }
       );
     }
   }
